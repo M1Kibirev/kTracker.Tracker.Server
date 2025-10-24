@@ -1,0 +1,6 @@
+@kTracker.Tracker.Server_HostAddress = http://localhost:5027
+
+GET {{kTracker.Tracker.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

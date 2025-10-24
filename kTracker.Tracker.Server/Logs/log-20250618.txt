@@ -1,0 +1,386 @@
+2025-06-18 01:52:31.025 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-06-18 01:52:31.042 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-06-18 01:52:31.061 +09:00 [INF] | Program.cs                | Инициализация: StorageService            |
+2025-06-18 01:52:31.063 +09:00 [INF] | Program.cs                | Инициализация: ApiService                |
+2025-06-18 01:52:31.063 +09:00 [INF] | Program.cs                | Инициализация: TrackingService           |
+2025-06-18 01:52:32.251 +09:00 [INF] | TrackingService.cs        | Сервис отслеживания запущен              |
+2025-06-18 01:52:32.253 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-18 01:52:33.487 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-18 01:52:33.491 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-18 01:52:33.507 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-18 01:52:33.516 +09:00 [INF] | ApiService.cs             | LoginAsync                               | Попытка входа пользователя
+2025-06-18 01:52:33.516 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-18 01:52:33.560 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-18 01:52:33.560 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-18 01:52:33.564 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-18 01:52:37.788 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Ошибка сети
+2025-06-18 01:52:37.788 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 01:52:37.790 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 01:52:37.791 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 01:52:41.886 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 01:52:41.886 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 01:52:41.926 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 01:52:41.926 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 01:57:37.783 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 01:57:37.785 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 01:57:41.893 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 01:57:41.893 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 01:57:41.917 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 01:57:41.917 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 02:02:37.799 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 02:02:37.800 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 02:02:41.915 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 02:02:41.915 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 02:02:41.938 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 02:02:41.938 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 02:07:37.796 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 02:07:37.799 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 02:07:41.932 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 02:07:41.932 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 02:07:41.955 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 02:07:41.955 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 02:12:37.801 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 02:12:37.803 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 02:12:41.914 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 02:12:41.914 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 02:12:41.936 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 02:12:41.936 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 02:39:56.692 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-06-18 02:39:56.700 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-06-18 02:39:56.714 +09:00 [INF] | Program.cs                | Инициализация: StorageService            |
+2025-06-18 02:39:56.716 +09:00 [INF] | Program.cs                | Инициализация: ApiService                |
+2025-06-18 02:39:56.717 +09:00 [INF] | Program.cs                | Инициализация: TrackingService           |
+2025-06-18 02:39:57.217 +09:00 [INF] | TrackingService.cs        | Сервис отслеживания запущен              |
+2025-06-18 02:39:57.219 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-18 02:39:58.370 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-18 02:39:58.375 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-18 02:39:58.396 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-18 02:39:58.405 +09:00 [INF] | ApiService.cs             | LoginAsync                               | Попытка входа пользователя
+2025-06-18 02:39:58.405 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-18 02:39:58.454 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-18 02:39:58.454 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-18 02:39:58.458 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-18 02:40:02.687 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Ошибка сети
+2025-06-18 02:40:02.687 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 02:40:02.690 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 02:40:02.691 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 02:40:06.787 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 02:40:06.787 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 02:40:06.817 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 02:40:06.817 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 02:40:27.431 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-06-18 02:40:27.438 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-06-18 02:40:27.452 +09:00 [INF] | Program.cs                | Инициализация: StorageService            |
+2025-06-18 02:40:27.453 +09:00 [INF] | Program.cs                | Инициализация: ApiService                |
+2025-06-18 02:40:27.453 +09:00 [INF] | Program.cs                | Инициализация: TrackingService           |
+2025-06-18 02:40:27.835 +09:00 [INF] | TrackingService.cs        | Сервис отслеживания запущен              |
+2025-06-18 02:40:27.837 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-18 02:40:28.819 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-18 02:40:28.823 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-18 02:40:28.841 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-18 02:40:28.848 +09:00 [INF] | ApiService.cs             | LoginAsync                               | Попытка входа пользователя
+2025-06-18 02:40:28.848 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-18 02:40:28.891 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-18 02:40:28.891 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-18 02:40:28.894 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-18 02:40:33.140 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Ошибка сети
+2025-06-18 02:40:33.140 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 02:40:33.142 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 02:40:33.143 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 02:40:37.259 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 02:40:37.259 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 02:40:37.289 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 02:40:37.289 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 02:43:43.343 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.FormatException: Input string was not in a correct format. Failure to parse near offset 424. Expected an ASCII digit.
+   at System.Text.ValueStringBuilder.AppendFormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.FormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.Format(String format, Object[] args)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.SqlExpressionVisitor.VisitExtension(Expression extensionExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.VisitExtension(Expression extensionExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.<GenerateFrom>b__50_0(TableExpressionBase e)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateList[T](IReadOnlyList`1 items, Action`1 generationAction, Action`1 joinAction)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFrom(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitSelect(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GetCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.RelationalCommandCache.GetRelationalCommandTemplate(IReadOnlyDictionary`2 parameters)
+   at Microsoft.EntityFrameworkCore.Internal.RelationalCommandResolverExtensions.RentAndPopulateRelationalCommand(RelationalCommandResolver relationalCommandResolver, RelationalQueryContext queryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.FormatException: Input string was not in a correct format. Failure to parse near offset 424. Expected an ASCII digit.
+   at System.Text.ValueStringBuilder.AppendFormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.FormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.Format(String format, Object[] args)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.SqlExpressionVisitor.VisitExtension(Expression extensionExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.VisitExtension(Expression extensionExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.<GenerateFrom>b__50_0(TableExpressionBase e)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateList[T](IReadOnlyList`1 items, Action`1 generationAction, Action`1 joinAction)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFrom(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitSelect(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GetCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.RelationalCommandCache.GetRelationalCommandTemplate(IReadOnlyDictionary`2 parameters)
+   at Microsoft.EntityFrameworkCore.Internal.RelationalCommandResolverExtensions.RentAndPopulateRelationalCommand(RelationalCommandResolver relationalCommandResolver, RelationalQueryContext queryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at kTracker.Tracker.Server.Controllers.DataController.GetLastInPolygonAsync(InternalPointDto[] points, Nullable`1 start, Nullable`1 end) in C:\Diploma\kTracker.Tracker.Server\kTracker.Tracker.Server\Controllers\DataController.cs:line 286
+2025-06-18 02:43:43.403 +09:00 [ERR] | DataController.cs         | POST data/locations/last-in-polygon      | Ошибка при возврате сотрудников в полигоне
+2025-06-18 02:43:43.403 +09:00 [ERR] | DataController.cs         | POST data/locations/last-in-polygon      | Input string was not in a correct format. Failure to parse near offset 424. Expected an ASCII digit.
+2025-06-18 02:43:49.334 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.FormatException: Input string was not in a correct format. Failure to parse near offset 424. Expected an ASCII digit.
+   at System.Text.ValueStringBuilder.AppendFormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.FormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.Format(String format, Object[] args)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.SqlExpressionVisitor.VisitExtension(Expression extensionExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.VisitExtension(Expression extensionExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.<GenerateFrom>b__50_0(TableExpressionBase e)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateList[T](IReadOnlyList`1 items, Action`1 generationAction, Action`1 joinAction)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFrom(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitSelect(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GetCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.RelationalCommandCache.GetRelationalCommandTemplate(IReadOnlyDictionary`2 parameters)
+   at Microsoft.EntityFrameworkCore.Internal.RelationalCommandResolverExtensions.RentAndPopulateRelationalCommand(RelationalCommandResolver relationalCommandResolver, RelationalQueryContext queryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.FormatException: Input string was not in a correct format. Failure to parse near offset 424. Expected an ASCII digit.
+   at System.Text.ValueStringBuilder.AppendFormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.FormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.Format(String format, Object[] args)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.SqlExpressionVisitor.VisitExtension(Expression extensionExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.VisitExtension(Expression extensionExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.<GenerateFrom>b__50_0(TableExpressionBase e)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateList[T](IReadOnlyList`1 items, Action`1 generationAction, Action`1 joinAction)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFrom(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitSelect(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GetCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.RelationalCommandCache.GetRelationalCommandTemplate(IReadOnlyDictionary`2 parameters)
+   at Microsoft.EntityFrameworkCore.Internal.RelationalCommandResolverExtensions.RentAndPopulateRelationalCommand(RelationalCommandResolver relationalCommandResolver, RelationalQueryContext queryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-18 02:43:49.356 +09:00 [ERR] | DataController.cs         | POST data/locations/last-in-polygon      | Ошибка при возврате сотрудников в полигоне
+2025-06-18 02:43:49.356 +09:00 [ERR] | DataController.cs         | POST data/locations/last-in-polygon      | Input string was not in a correct format. Failure to parse near offset 424. Expected an ASCII digit.
+2025-06-18 02:43:54.823 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.FormatException: Input string was not in a correct format. Failure to parse near offset 424. Expected an ASCII digit.
+   at System.Text.ValueStringBuilder.AppendFormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.FormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.Format(String format, Object[] args)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.SqlExpressionVisitor.VisitExtension(Expression extensionExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.VisitExtension(Expression extensionExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.<GenerateFrom>b__50_0(TableExpressionBase e)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateList[T](IReadOnlyList`1 items, Action`1 generationAction, Action`1 joinAction)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFrom(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitSelect(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GetCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.RelationalCommandCache.GetRelationalCommandTemplate(IReadOnlyDictionary`2 parameters)
+   at Microsoft.EntityFrameworkCore.Internal.RelationalCommandResolverExtensions.RentAndPopulateRelationalCommand(RelationalCommandResolver relationalCommandResolver, RelationalQueryContext queryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.FormatException: Input string was not in a correct format. Failure to parse near offset 424. Expected an ASCII digit.
+   at System.Text.ValueStringBuilder.AppendFormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.FormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.Format(String format, Object[] args)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.SqlExpressionVisitor.VisitExtension(Expression extensionExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.VisitExtension(Expression extensionExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.<GenerateFrom>b__50_0(TableExpressionBase e)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateList[T](IReadOnlyList`1 items, Action`1 generationAction, Action`1 joinAction)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFrom(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitSelect(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GetCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.RelationalCommandCache.GetRelationalCommandTemplate(IReadOnlyDictionary`2 parameters)
+   at Microsoft.EntityFrameworkCore.Internal.RelationalCommandResolverExtensions.RentAndPopulateRelationalCommand(RelationalCommandResolver relationalCommandResolver, RelationalQueryContext queryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+2025-06-18 02:43:54.846 +09:00 [ERR] | DataController.cs         | POST data/locations/last-in-polygon      | Ошибка при возврате сотрудников в полигоне
+2025-06-18 02:43:54.846 +09:00 [ERR] | DataController.cs         | POST data/locations/last-in-polygon      | Input string was not in a correct format. Failure to parse near offset 424. Expected an ASCII digit.
+2025-06-18 02:44:03.908 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.FormatException: Input string was not in a correct format. Failure to parse near offset 424. Expected an ASCII digit.
+   at System.Text.ValueStringBuilder.AppendFormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.FormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.Format(String format, Object[] args)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.SqlExpressionVisitor.VisitExtension(Expression extensionExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.VisitExtension(Expression extensionExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.<GenerateFrom>b__50_0(TableExpressionBase e)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateList[T](IReadOnlyList`1 items, Action`1 generationAction, Action`1 joinAction)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFrom(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitSelect(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GetCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.RelationalCommandCache.GetRelationalCommandTemplate(IReadOnlyDictionary`2 parameters)
+   at Microsoft.EntityFrameworkCore.Internal.RelationalCommandResolverExtensions.RentAndPopulateRelationalCommand(RelationalCommandResolver relationalCommandResolver, RelationalQueryContext queryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.FormatException: Input string was not in a correct format. Failure to parse near offset 424. Expected an ASCII digit.
+   at System.Text.ValueStringBuilder.AppendFormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.FormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at System.String.Format(String format, Object[] args)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitFromSql(FromSqlExpression fromSqlExpression)
+   at Microsoft.EntityFrameworkCore.Query.SqlExpressionVisitor.VisitExtension(Expression extensionExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.VisitExtension(Expression extensionExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.<GenerateFrom>b__50_0(TableExpressionBase e)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateList[T](IReadOnlyList`1 items, Action`1 generationAction, Action`1 joinAction)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateFrom(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.VisitSelect(SelectExpression selectExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Query.Internal.NpgsqlQuerySqlGenerator.GenerateRootCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.QuerySqlGenerator.GetCommand(Expression queryExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.RelationalCommandCache.GetRelationalCommandTemplate(IReadOnlyDictionary`2 parameters)
+   at Microsoft.EntityFrameworkCore.Internal.RelationalCommandResolverExtensions.RentAndPopulateRelationalCommand(RelationalCommandResolver relationalCommandResolver, RelationalQueryContext queryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+2025-06-18 02:44:03.934 +09:00 [ERR] | DataController.cs         | POST data/locations/last-in-polygon      | Ошибка при возврате сотрудников в полигоне
+2025-06-18 02:44:03.935 +09:00 [ERR] | DataController.cs         | POST data/locations/last-in-polygon      | Input string was not in a correct format. Failure to parse near offset 424. Expected an ASCII digit.
+2025-06-18 02:47:48.601 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-06-18 02:47:48.609 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-06-18 02:47:48.620 +09:00 [INF] | Program.cs                | Инициализация: StorageService            |
+2025-06-18 02:47:48.621 +09:00 [INF] | Program.cs                | Инициализация: ApiService                |
+2025-06-18 02:47:48.621 +09:00 [INF] | Program.cs                | Инициализация: TrackingService           |
+2025-06-18 02:47:49.069 +09:00 [INF] | TrackingService.cs        | Сервис отслеживания запущен              |
+2025-06-18 02:47:49.071 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-18 02:47:49.991 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-18 02:47:49.995 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-18 02:47:50.011 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-18 02:47:50.018 +09:00 [INF] | ApiService.cs             | LoginAsync                               | Попытка входа пользователя
+2025-06-18 02:47:50.018 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-18 02:47:50.062 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-18 02:47:50.062 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-18 02:47:50.066 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-18 02:47:54.287 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Ошибка сети
+2025-06-18 02:47:54.287 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 02:47:54.289 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 02:47:54.291 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 02:47:58.370 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 02:47:58.370 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 02:47:58.401 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 02:47:58.402 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 02:52:54.301 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 02:52:54.301 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 02:52:58.408 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 02:52:58.408 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 02:52:58.432 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 02:52:58.432 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 02:57:54.285 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 02:57:54.285 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 02:57:58.383 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 02:57:58.383 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 02:57:58.408 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 02:57:58.408 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 03:02:54.289 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 03:02:54.290 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 03:02:58.393 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 03:02:58.393 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 03:02:58.417 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 03:02:58.417 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 03:07:54.289 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 03:07:54.291 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 03:07:58.383 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 03:07:58.383 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 03:07:58.407 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 03:07:58.407 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 03:12:54.289 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 03:12:54.289 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 03:12:58.405 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 03:12:58.405 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 03:12:58.426 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 03:12:58.426 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 03:17:54.289 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 03:17:54.289 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 03:17:58.418 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 03:17:58.418 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 03:17:58.439 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 03:17:58.439 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 03:22:54.285 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 03:22:54.285 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 03:22:58.415 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 03:22:58.415 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 03:22:58.437 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 03:22:58.437 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 03:27:54.284 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 03:27:54.285 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 03:27:58.369 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 03:27:58.369 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 03:27:58.395 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 03:27:58.395 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 03:32:54.284 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 03:32:54.285 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 03:32:58.421 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 03:32:58.421 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 03:32:58.442 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 03:32:58.442 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-18 03:37:54.286 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-18 03:37:54.286 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-18 03:37:58.420 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-18 03:37:58.420 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-18 03:37:58.442 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-18 03:37:58.442 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных

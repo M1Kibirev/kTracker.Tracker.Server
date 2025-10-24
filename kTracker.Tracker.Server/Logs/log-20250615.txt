@@ -1,0 +1,1313 @@
+2025-06-15 13:31:57.729 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-06-15 13:31:57.751 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-06-15 13:31:57.768 +09:00 [INF] | Program.cs                | Инициализация: StorageService            |
+2025-06-15 13:31:57.771 +09:00 [INF] | Program.cs                | Инициализация: ApiService                |
+2025-06-15 13:31:57.771 +09:00 [INF] | Program.cs                | Инициализация: TrackingService           |
+2025-06-15 13:31:58.872 +09:00 [INF] | TrackingService.cs        | Сервис отслеживания запущен              |
+2025-06-15 13:31:58.874 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-15 13:31:59.956 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-15 13:31:59.961 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-15 13:31:59.984 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-15 13:31:59.994 +09:00 [INF] | ApiService.cs             | LoginAsync                               | Попытка входа пользователя
+2025-06-15 13:31:59.994 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-15 13:32:00.037 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-15 13:32:00.038 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-15 13:32:00.041 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-15 13:32:04.229 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Ошибка сети
+2025-06-15 13:32:04.229 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 13:32:04.231 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 13:32:04.232 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 13:32:08.283 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 13:32:08.283 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 13:32:08.284 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 13:32:08.284 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 13:37:04.237 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 13:37:04.237 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 13:37:08.345 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 13:37:08.345 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 13:37:08.345 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 13:37:08.345 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 13:42:04.230 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 13:42:04.230 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 13:42:08.319 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 13:42:08.319 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 13:42:08.319 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 13:42:08.319 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 13:47:04.227 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 13:47:04.228 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 13:47:08.319 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 13:47:08.319 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 13:47:08.319 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 13:47:08.319 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 13:52:04.229 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 13:52:04.229 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 13:52:08.311 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 13:52:08.311 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 13:52:08.311 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 13:52:08.311 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 13:55:55.323 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-06-15 13:55:55.330 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-06-15 13:55:55.347 +09:00 [INF] | Program.cs                | Инициализация: StorageService            |
+2025-06-15 13:55:55.349 +09:00 [INF] | Program.cs                | Инициализация: ApiService                |
+2025-06-15 13:55:55.349 +09:00 [INF] | Program.cs                | Инициализация: TrackingService           |
+2025-06-15 13:55:56.070 +09:00 [INF] | TrackingService.cs        | Сервис отслеживания запущен              |
+2025-06-15 13:55:56.072 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-15 13:55:56.908 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-15 13:55:56.912 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-15 13:55:56.927 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-15 13:55:56.933 +09:00 [INF] | ApiService.cs             | LoginAsync                               | Попытка входа пользователя
+2025-06-15 13:55:56.933 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-15 13:55:56.973 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-15 13:55:56.974 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-15 13:55:56.977 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-15 13:56:01.126 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Ошибка сети
+2025-06-15 13:56:01.127 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 13:56:01.128 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 13:56:01.129 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 13:56:05.219 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 13:56:05.219 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 13:56:05.220 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 13:56:05.220 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 13:57:56.230 +09:00 [ERR] Failed executing DbCommand (3ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 13:57:56.240 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 13:57:56.241 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 13:57:56.241 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 13:57:58.453 +09:00 [ERR] Failed executing DbCommand (1ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 13:57:58.455 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+2025-06-15 13:57:58.455 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 13:57:58.455 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 13:58:00.500 +09:00 [ERR] Failed executing DbCommand (1ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 13:58:00.502 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 13:58:00.503 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 13:58:00.503 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 13:58:04.883 +09:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 13:58:04.885 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 13:58:04.886 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 13:58:04.886 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 13:58:06.463 +09:00 [ERR] Failed executing DbCommand (1ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 13:58:06.465 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 13:58:06.466 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 13:58:06.466 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 13:58:10.375 +09:00 [ERR] Failed executing DbCommand (1ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 13:58:10.377 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+2025-06-15 13:58:10.377 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 13:58:10.377 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 13:58:11.459 +09:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 13:58:11.461 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 13:58:11.462 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 13:58:11.462 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 13:58:13.119 +09:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 13:58:13.122 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 13:58:13.122 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 13:58:13.122 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 13:58:15.273 +09:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 13:58:15.274 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 13:58:15.275 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 13:58:15.275 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 13:58:51.922 +09:00 [ERR] Failed executing DbCommand (3ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 13:58:51.926 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 13:58:51.927 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 13:58:51.927 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 14:01:01.115 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 14:01:01.116 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 14:01:05.194 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 14:01:05.194 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 14:01:05.195 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 14:01:05.195 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 14:06:01.118 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 14:06:01.118 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 14:06:05.176 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 14:06:05.176 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 14:06:05.176 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 14:06:05.176 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 14:11:01.121 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 14:11:01.123 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 14:11:05.209 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 14:11:05.209 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 14:11:05.210 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 14:11:05.210 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 14:16:01.124 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 14:16:01.125 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 14:16:05.217 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 14:16:05.217 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 14:16:05.218 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 14:16:05.218 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 14:21:01.125 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 14:21:01.126 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 14:21:05.201 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 14:21:05.201 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 14:21:05.201 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 14:21:05.201 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 14:26:01.142 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 14:26:01.142 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 14:26:05.197 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 14:26:05.197 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 14:26:05.197 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 14:26:05.197 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 14:28:05.064 +09:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 14:28:05.066 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 14:28:05.067 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 14:28:05.067 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 14:28:08.635 +09:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 14:28:08.637 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 14:28:08.637 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 14:28:08.637 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 14:28:11.391 +09:00 [ERR] Failed executing DbCommand (1ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 14:28:11.393 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 14:28:11.394 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 14:28:11.394 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 14:28:13.194 +09:00 [ERR] Failed executing DbCommand (1ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 14:28:13.196 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 14:28:13.197 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 14:28:13.197 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 14:28:14.947 +09:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 14:28:14.950 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 14:28:14.951 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 14:28:14.951 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 14:28:16.975 +09:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 14:28:16.976 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 14:28:16.977 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 14:28:16.977 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 14:28:55.191 +09:00 [ERR] Failed executing DbCommand (3ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 14:28:55.193 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 14:28:55.193 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 14:28:55.193 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 14:28:57.926 +09:00 [ERR] Failed executing DbCommand (1ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 14:28:57.927 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 14:28:57.928 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 14:28:57.928 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 14:30:28.291 +09:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 14:30:28.293 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 14:30:28.294 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Ошибка при возврате сотрудников в области
+2025-06-15 14:30:28.294 +09:00 [ERR] | DataController.cs         | POST data/locations/current-in-circle    | Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+2025-06-15 14:31:01.128 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 14:31:01.129 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 14:31:05.190 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 14:31:05.190 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 14:31:05.190 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 14:31:05.190 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 14:32:49.261 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-06-15 14:32:49.275 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-06-15 14:32:49.288 +09:00 [INF] | Program.cs                | Инициализация: StorageService            |
+2025-06-15 14:32:49.289 +09:00 [INF] | Program.cs                | Инициализация: ApiService                |
+2025-06-15 14:32:49.289 +09:00 [INF] | Program.cs                | Инициализация: TrackingService           |
+2025-06-15 14:32:50.056 +09:00 [INF] | TrackingService.cs        | Сервис отслеживания запущен              |
+2025-06-15 14:32:50.057 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-15 14:32:51.094 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-15 14:32:51.099 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-15 14:32:51.114 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-15 14:32:51.120 +09:00 [INF] | ApiService.cs             | LoginAsync                               | Попытка входа пользователя
+2025-06-15 14:32:51.121 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-15 14:32:51.161 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-15 14:32:51.161 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-15 14:32:51.164 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-15 14:32:55.352 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Ошибка сети
+2025-06-15 14:32:55.352 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 14:32:55.354 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 14:32:55.355 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 14:32:59.460 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 14:32:59.460 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 14:32:59.488 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 14:32:59.488 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-15 14:33:45.907 +09:00 [ERR] Failed executing DbCommand (4ms) [Parameters=[p0='?' (DbType = Double), p1='?' (DbType = Double), p2='?' (DbType = Double), p3='?' (DbType = DateTime), p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT k."Id", k."EmployeeId", e."Id", e."Name", e."Patronymic", e."Surname", k."Latitude", k."Longitude", k."UpdateTime"
+FROM (
+
+                            SELECT DISTINCT ON ("EmployeeId") *
+                            FROM public."Locations"
+                            WHERE ST_DWithin(
+                                ST_Transform("GeoPoint", 3857),
+                                ST_Transform(ST_SetSRID(ST_MakePoint(@p0, @p1), 4326), 3857),
+                                @p2
+                            )
+                            AND "UpdateTime" BETWEEN @p3 AND @p4
+                            ORDER BY "EmployeeId", "UpdateTime" DESC
+                        
+) AS k
+INNER JOIN public."Employees" AS e ON k."EmployeeId" = e."Id"
+2025-06-15 14:33:45.916 +09:00 [ERR] An exception occurred while iterating over the results of a query for context type 'kTracker.Tracker.Server.Data.AppDbContext'.
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTimeOffset with Offset=09:00:00 to PostgreSQL type 'timestamp with time zone', only offset 0 (UTC) is supported.  (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeOffsetConverter.WriteCore(PgWriter writer, DateTimeOffset value)
+   at Npgsql.Internal.PgBufferedConverter`1.Write(PgWriter writer, T value)
+   at Npgsql.Internal.PgBufferedConverter`1.WriteAsObject(Boolean async, PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.Internal.PgConverter.WriteAsObjectAsync(PgWriter writer, Object value, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.WriteValue(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlParameter.Write(Boolean async, PgWriter writer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.WriteBind(List`1 parameters, String portal, Byte[] asciiName, Boolean allResultTypesAreUnknown, Boolean[] unknownResultTypeList, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.<Write>g__WriteExecute|101_0(NpgsqlConnector connector, Boolean async, Boolean flush, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-06-15 14:35:16.267 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-06-15 14:35:16.276 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-06-15 14:35:16.290 +09:00 [INF] | Program.cs                | Инициализация: StorageService            |
+2025-06-15 14:35:16.291 +09:00 [INF] | Program.cs                | Инициализация: ApiService                |
+2025-06-15 14:35:16.291 +09:00 [INF] | Program.cs                | Инициализация: TrackingService           |
+2025-06-15 14:35:16.682 +09:00 [INF] | TrackingService.cs        | Сервис отслеживания запущен              |
+2025-06-15 14:35:16.685 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-15 14:35:17.546 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-15 14:35:17.550 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-15 14:35:17.566 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-15 14:35:17.571 +09:00 [INF] | ApiService.cs             | LoginAsync                               | Попытка входа пользователя
+2025-06-15 14:35:17.571 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-15 14:35:17.612 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-15 14:35:17.612 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-15 14:35:17.616 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-15 14:35:21.795 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Ошибка сети
+2025-06-15 14:35:21.795 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 14:35:21.798 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-15 14:35:21.799 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-15 14:35:25.880 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-15 14:35:25.880 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-15 14:35:25.909 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-15 14:35:25.909 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных

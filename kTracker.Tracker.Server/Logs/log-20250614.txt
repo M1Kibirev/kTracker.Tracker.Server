@@ -1,0 +1,113 @@
+2025-06-14 21:50:38.756 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-06-14 21:50:38.775 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-06-14 21:50:38.790 +09:00 [INF] | Program.cs                | Инициализация: StorageService            |
+2025-06-14 21:50:38.791 +09:00 [INF] | Program.cs                | Инициализация: ApiService                |
+2025-06-14 21:50:38.792 +09:00 [INF] | Program.cs                | Инициализация: TrackingService           |
+2025-06-14 21:50:39.777 +09:00 [INF] | TrackingService.cs        | Сервис отслеживания запущен              |
+2025-06-14 21:50:39.779 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-14 21:50:40.871 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-14 21:50:40.875 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-14 21:50:40.888 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-14 21:50:40.896 +09:00 [INF] | ApiService.cs             | LoginAsync                               | Попытка входа пользователя
+2025-06-14 21:50:40.896 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу username_key
+2025-06-14 21:50:40.939 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу username_key
+2025-06-14 21:50:40.940 +09:00 [INF] | StorageService            | GetAsync                                 | Попытка возврата по ключу password_key
+2025-06-14 21:50:40.943 +09:00 [INF] | StorageService            | GetAsync                                 | Успешный возврат по ключу password_key
+2025-06-14 21:50:45.123 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Ошибка сети
+2025-06-14 21:50:45.123 +09:00 [ERR] | ApiService.cs             | LoginAsync                               | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 21:50:45.125 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 21:50:45.126 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 21:50:49.202 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 21:50:49.202 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 21:50:49.202 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 21:50:49.202 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 21:55:45.125 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 21:55:45.126 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 21:55:49.197 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 21:55:49.197 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 21:55:49.198 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 21:55:49.198 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 22:00:45.134 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 22:00:45.135 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 22:00:49.199 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 22:00:49.199 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 22:00:49.200 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 22:00:49.200 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 22:05:45.134 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 22:05:45.135 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 22:05:49.233 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 22:05:49.233 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 22:05:49.233 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 22:05:49.233 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 22:10:45.129 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 22:10:45.130 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 22:10:49.235 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 22:10:49.235 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 22:10:49.235 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 22:10:49.235 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 22:15:45.125 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 22:15:45.125 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 22:15:49.224 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 22:15:49.224 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 22:15:49.224 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 22:15:49.224 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 22:20:45.131 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 22:20:45.132 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 22:20:49.219 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 22:20:49.219 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 22:20:49.219 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 22:20:49.219 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 22:25:45.125 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 22:25:45.125 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 22:25:49.230 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 22:25:49.230 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 22:25:49.231 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 22:25:49.231 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 22:30:45.137 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 22:30:45.138 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 22:30:49.248 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 22:30:49.248 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 22:30:49.248 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 22:30:49.248 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 22:35:45.133 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 22:35:45.133 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 22:35:49.212 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 22:35:49.212 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 22:35:49.212 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 22:35:49.212 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 22:40:45.128 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 22:40:45.129 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 22:40:49.220 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 22:40:49.220 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 22:40:49.221 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 22:40:49.221 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 22:45:45.138 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 22:45:45.138 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 22:45:49.246 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 22:45:49.246 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 22:45:49.246 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 22:45:49.246 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 22:50:45.136 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 22:50:45.136 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 22:50:49.235 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 22:50:49.235 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 22:50:49.236 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 22:50:49.236 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 22:55:45.134 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 22:55:45.135 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 22:55:49.260 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 22:55:49.260 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 22:55:49.260 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 22:55:49.260 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 23:00:45.134 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 23:00:45.134 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 23:00:49.217 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 23:00:49.217 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 23:00:49.218 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 23:00:49.218 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных
+2025-06-14 23:05:45.128 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-06-14 23:05:45.128 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-06-14 23:05:49.223 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Ошибка сети
+2025-06-14 23:05:49.223 +09:00 [ERR] | ApiService.cs             | GetAllEmployeesAsync                     | Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:7294)
+2025-06-14 23:05:49.224 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка обновления
+2025-06-14 23:05:49.224 +09:00 [ERR] | TrackingService.cs        | DoWork                                   | Ошибка возврата данных

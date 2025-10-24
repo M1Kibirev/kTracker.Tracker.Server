@@ -1,0 +1,8 @@
+2025-05-28 00:00:23.026 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-05-28 00:00:23.027 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-05-28 00:00:23.112 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Список сотрудников успешно получен
+2025-05-28 00:00:23.127 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Обновление данных успешно
+2025-05-28 00:05:23.026 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Запуск обновления данных местоположения
+2025-05-28 00:05:23.026 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Запрос всех сотрудников
+2025-05-28 00:05:23.079 +09:00 [INF] | ApiService.cs             | GetAllEmployeesAsync                     | Список сотрудников успешно получен
+2025-05-28 00:05:23.104 +09:00 [INF] | TrackingService.cs        | DoWork                                   | Обновление данных успешно
